@@ -10,20 +10,20 @@ export const profile = {
   },
 
   introduction:
-    "I'm a software developer passionate about solving problems and building reliable, efficient applications.",
+    "I'm an Information Technology student and software developer interested in building reliable, scalable and meaningful software.",
 
   about: {
     heading: "Curious by nature. Developer by choice.",
 
     description:
-      "I'm an Information Technology student with a passion for software development, problem-solving and exploring new technologies.",
+      "I'm a B.Tech Information Technology student at USICT, Guru Gobind Singh Indraprastha University, with an interest in software development, backend engineering and system design. I enjoy solving problems, exploring technologies and building practical applications.",
 
     currentFocus:
       "Constantly learning, exploring new technologies and building meaningful software solutions.",
   },
 
   contactDescription:
-    "I'm interested in software engineering opportunities, open-source collaboration and challenging technical projects.",
+    "I'm open to software engineering internships, open-source collaborations and opportunities to work on meaningful technical problems.",
 
   footer: {
     year: 2026,
@@ -32,9 +32,9 @@ export const profile = {
 
   links: {
     github: "https://github.com/nitin-devx",
-    linkedin: "",
-    email: "",
-    leetcode: "",
+    linkedin: "https://www.linkedin.com/in/nitin-19ab33366/",
+    email: "nitinwork42@gmail.com",
+    leetcode: "https://leetcode.com/u/nitin-dev/",
     codeforces: "",
     resume: "/resume.pdf",
   },

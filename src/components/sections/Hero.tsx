@@ -1,5 +1,5 @@
 import Container from "@/components/ui/Container";
-import { ArrowDownRight } from "lucide-react";
+import { ArrowDownRight, Download } from "lucide-react";
 import { profile } from "@/data/profile";
 
 export default function Hero() {
@@ -25,17 +25,22 @@ export default function Hero() {
             </h1>
           </div>
 
-          <div className="md:border-l md:border-border md:pl-6">
-            <p className="max-w-sm text-sm leading-7 text-muted md:text-base">
-              {profile.introduction}
-            </p>
-
+          <div className="mt-6 flex flex-wrap items-center gap-3">
             <a
               href="#work"
-              className="mt-5 inline-flex items-center gap-5 bg-primary px-5 py-3 text-sm text-background transition-colors hover:bg-primary/90"
+              className="inline-flex items-center gap-4 bg-[#24382d] px-6 py-3 text-sm text-white transition-colors hover:bg-[#354d3e]"
             >
               Explore my work
-              <ArrowDownRight size={17} />
+              <ArrowDownRight size={16} />
+            </a>
+
+            <a
+              href="/resume.pdf"
+              download
+              className="inline-flex items-center gap-3 border border-border px-6 py-3 text-sm transition-colors hover:bg-[#e5e7dc]"
+            >
+              <Download size={16} />
+              Resume
             </a>
           </div>
         </div>

@@ -106,46 +106,60 @@ export const caseStudies: Record<string, CaseStudy> = {
   ],
 },
 
-  "hostel-management-system": {
-    problem:
-      "Real-time communication requires efficient message transmission and mechanisms for protecting message contents.",
+"hostel-management-system": {
+  problem:
+    "Manual hostel administration makes it difficult to manage room availability, student applications, room allocations and administrative records efficiently.",
 
-    solution:
-      "Develop a WebSocket-based messaging application with rooms, message delivery states and ECDH key exchange.",
+  solution:
+    "Build a centralized full-stack hostel management platform that automates student applications, room allocation and administrative workflows through role-based access and RESTful APIs.",
 
-    architecture: [
-      "Client A",
-      "WebSocket Server",
-      "Room Management",
-      "Client B",
-    ],
+  architecture: [
+    "React Client",
+    "Express REST API",
+    "JWT Authentication",
+    "Controllers & Middleware",
+    "Sequelize ORM",
+    "PostgreSQL Database",
+  ],
 
-    features: [
-      "Real-time communication",
-      "Room-based messaging",
-      "Typing indicators",
-      "Message delivery states",
-      "ECDH key exchange",
-    ],
+  features: [
+    "Role-based access for administrators and students",
+    "JWT-based authentication and authorization",
+    "Hostel and room management",
+    "Student application submission and approval",
+    "Room allocation and availability tracking",
+    "Responsive administrator and student dashboards",
+    "RESTful API integration",
+    "Centralized relational database management",
+  ],
 
-    challenges: [
-      "Maintaining WebSocket connections.",
-      "Managing multiple chat rooms.",
-      "Coordinating cryptographic key exchange.",
-      "Maintaining message delivery states.",
-    ],
+  challenges: [
+    "Designing relational database models for students, hostels, rooms and applications.",
+    "Maintaining consistent room availability during allocation.",
+    "Implementing secure authentication and role-based authorization.",
+    "Managing application approval and room allocation workflows.",
+    "Handling input validation and API errors.",
+    "Configuring database connectivity across development and production environments.",
+  ],
 
-    testing: [
-      "Verify room isolation.",
-      "Verify message delivery.",
-      "Verify key exchange behavior.",
-    ],
+  testing: [
+    "Verify student and administrator authentication.",
+    "Validate role-based access restrictions.",
+    "Verify hostel and room management operations.",
+    "Validate student application approval and rejection workflows.",
+    "Verify room allocation and availability updates.",
+    "Test API validation and error handling.",
+    "Verify dashboard responsiveness across screen sizes.",
+  ],
 
-    futureImprovements: [
-      "Persistent message storage.",
-      "Horizontal scaling.",
-      "Connection reconnection strategies.",
-      "Security audit.",
-    ],
-  },
+  futureImprovements: [
+    "Automated room allocation based on student preferences.",
+    "Online hostel fee payment integration.",
+    "Real-time application status notifications.",
+    "Digital maintenance and complaint management.",
+    "Administrative analytics and reporting.",
+    "Audit logging for sensitive administrative operations.",
+    "Expanded automated unit and integration test coverage.",
+  ],
+},
 };
