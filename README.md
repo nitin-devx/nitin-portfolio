@@ -4,6 +4,8 @@ A personal portfolio built with Next.js and TypeScript to showcase software engi
 
 Rather than simply listing technologies, the portfolio explains how systems work, why particular engineering decisions were made, and what can be improved.
 
+**Live portfolio:** [nitin-portfolio1-iota.vercel.app](https://nitin-portfolio1-iota.vercel.app/)
+
 ## Features
 
 - **Responsive portfolio** — editorial typography and an asymmetric bento layout, designed for desktop, tablet, and mobile.
@@ -28,7 +30,17 @@ Rather than simply listing technologies, the portfolio explains how systems work
 | Unit testing | Vitest |
 | End-to-end testing | Playwright |
 | Code quality | ESLint, TypeScript |
-| Deployment | Vercel (planned) |
+| Deployment | Vercel |
+
+## Featured Projects
+
+| Project | Focus |
+| --- | --- |
+| [Universal Distributed Cache](https://nitin-portfolio1-iota.vercel.app/projects/distributed-cache) | Backend engineering, cache isolation, eviction policies, and metrics |
+| [Hostel Management System](https://nitin-portfolio1-iota.vercel.app/projects/hostel-management-system) | Full-stack application, role-based access, room allocation, and approvals |
+| [ReviewForge](https://nitin-portfolio1-iota.vercel.app/projects/review-forge) | AI-powered pull request review using GitHub Actions |
+
+Explore the [Engineering Lab](https://nitin-portfolio1-iota.vercel.app/lab) to experiment with LRU caching in the browser.
 
 ## Architecture
 
@@ -207,7 +219,15 @@ When adding a project, ensure its ID in `projects.ts` matches a corresponding en
 
 ## Deployment
 
-The intended hosting platform is Vercel. Import the GitHub repository as a Next.js project, set the Node.js version to match your local environment, and configure `NEXT_PUBLIC_SITE_URL` with the final production domain. Redeploy after updating the environment variable so that metadata and sitemap URLs reflect the live website.
+The portfolio is deployed on Vercel at [nitin-portfolio1-iota.vercel.app](https://nitin-portfolio1-iota.vercel.app/).
+
+For a new deployment, import the GitHub repository as a Next.js project, set the Node.js version to match your local environment, and configure the production environment variable:
+
+```env
+NEXT_PUBLIC_SITE_URL=https://nitin-portfolio1-iota.vercel.app
+```
+
+Redeploy after updating the environment variable so that metadata and sitemap URLs reflect the live website.
 
 ## Author
 
