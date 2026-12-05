@@ -4,13 +4,14 @@ import Footer from "@/components/layout/Footer";
 import Container from "@/components/ui/Container";
 import SectionHeading from "@/components/ui/SectionHeading";
 import CacheSimulator from "@/features/cache-simulator/CacheSimulator";
+import ConcurrencySimulator from "@/components/concurrency/ConcurrencySimulator";
 import { profile } from "@/data/profile";
 
 export const metadata: Metadata = {
   title: `Engineering Lab | ${profile.name}`,
 
   description:
-    "Interactive experiments exploring caching and software engineering concepts.",
+    "Interactive experiments exploring caching, concurrency, and software engineering concepts.",
 };
 
 export default function LabPage() {
@@ -33,6 +34,7 @@ export default function LabPage() {
             through interactive experiments and simulations.
           </p>
 
+          {/* Experiment 01 — Cache Simulator */}
           <section className="mt-12">
             <SectionHeading
               title="Caching & Eviction"
@@ -41,6 +43,17 @@ export default function LabPage() {
 
             <CacheSimulator />
           </section>
+
+          {/* Experiment 02 — Concurrency Simulator */}
+          <section className="mt-16 border-t border-border pt-12">
+            <SectionHeading
+              title="Concurrency & Worker Pools"
+              label="EXPERIMENT 02"
+            />
+
+            <ConcurrencySimulator />
+          </section>
+
         </Container>
       </main>
 

@@ -7,6 +7,7 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import Container from "@/components/ui/Container";
 import { articles } from "@/data/articles";
+import ConcurrencyArticleExtras from "@/components/concurrency/ConcurrencyArticleExtras";
 
 import { profile } from "@/data/profile";
 
@@ -109,6 +110,11 @@ async function ArticleContent({ params }: PageProps) {
             ))}
           </div>
 
+          {slug === "understanding-bounded-concurrency" && (
+            <div className="mt-12 border-t border-border pt-10">
+              <ConcurrencyArticleExtras />
+            </div>
+          )}
           {slug === "understanding-lru-cache" && (
             <Link
               href="/lab"
